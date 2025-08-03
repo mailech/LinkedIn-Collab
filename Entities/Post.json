@@ -1,0 +1,35 @@
+
+{
+  "name": "Post",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Optional post title, max 100 characters"
+    },
+    "content": {
+      "type": "string",
+      "description": "Post content, max 500 characters"
+    },
+    "author_name": {
+      "type": "string",
+      "description": "Name of the post author"
+    },
+    "media_url": {
+      "type": "string",
+      "description": "URL for an uploaded image or video"
+    },
+    "media_type": {
+      "type": "string",
+      "enum": [
+        "image",
+        "video"
+      ],
+      "description": "Type of media uploaded"
+    }
+  },
+  "required": [
+    "content",
+    "author_name"
+  ]
+}

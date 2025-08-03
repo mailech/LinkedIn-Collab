@@ -1,0 +1,20 @@
+{
+  "name": "Message",
+  "type": "object",
+  "properties": {
+    "conversation_id": {
+      "type": "string"
+    },
+    "content": {
+      "type": "string"
+    },
+    "sender_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "conversation_id",
+    "content",
+    "sender_id"
+  ]
+}

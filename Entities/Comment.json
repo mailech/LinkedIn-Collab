@@ -1,0 +1,23 @@
+{
+  "name": "Comment",
+  "type": "object",
+  "properties": {
+    "post_id": {
+      "type": "string",
+      "description": "The ID of the post being commented on"
+    },
+    "content": {
+      "type": "string",
+      "description": "The content of the comment"
+    },
+    "author_name": {
+      "type": "string",
+      "description": "The name of the comment author"
+    }
+  },
+  "required": [
+    "post_id",
+    "content",
+    "author_name"
+  ]
+}
